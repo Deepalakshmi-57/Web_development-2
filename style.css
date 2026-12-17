@@ -1,0 +1,31 @@
+.box{
+    height: 100px;
+    width: 300px;
+    padding:10px;
+    margin: 50px;
+    border:20px solid blue;
+    background-colour: rgb(255, 192, 250);
+    box-sizing:content-box;
+}
+.photo{
+  border-radius: 200px ;
+  margin: 20px;
+  height:150px;
+  width: 150px;
+  object-fit:cover;
+  border:10px solid mediumpurple;
+  background-image: inherit;
+}
+body{
+    background-color: brown;
+}
+button{
+    background-color: blueviolet;
+    cursor: pointer;
+}
+.pen{
+    height: 200px;
+    width: 200px;
+    border: 20px solid silver;
+    background-color: blue;
+}
